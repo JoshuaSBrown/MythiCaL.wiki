@@ -1,4 +1,5 @@
  * [Compiling with the library](https://github.com/JoshuaSBrown/CoarseGrainSites/wiki/1.-Compiling-with-the-library)
- * [Tutorial I.a Background](https://github.com/JoshuaSBrown/CoarseGrainSites/wiki/2.-I.a-Tutorial-Charge-Transport-Simulations-Background)
- * [Tutorial I.b Implementation](https://github.com/JoshuaSBrown/CoarseGrainSites/wiki/2.-I.b-Tutorial-Charge-Transport-Simulations-Implementation)
+ * [Tutorial I.a Background](https://github.com/JoshuaSBrown/CoarseGrainSites/wiki/2.-I.a-Tutorial-CTS-Background)
+ * [Tutorial I.b Implementation](https://github.com/JoshuaSBrown/CoarseGrainSites/wiki/2.-I.b-Tutorial-CTS-Implementation)
+ * [Tutorial I.c Implementation 2](https://github.com/JoshuaSBrown/CoarseGrainSites/wiki/2.-I.b-Tutorial-CTS-Implementation-2)
  * [Common Errors](https://github.com/JoshuaSBrown/CoarseGrainSites/wiki/3.-Common-Errors)
